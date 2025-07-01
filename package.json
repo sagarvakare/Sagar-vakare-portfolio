@@ -37,7 +37,7 @@
     "tailwind-merge": "^2.5.2",
     "tailwindcss-animate": "^1.0.7",
     "three": "^0.173.0",
-    "three-globe": "^2.41.12"
+    "three-globe": "^2.43.0"
   },
   "devDependencies": {
     "@types/react": "^18",
